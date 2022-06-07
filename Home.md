@@ -17,4 +17,9 @@
     <td>Values</td>
     <td>Description</td>
   </tr>
+  <tr>
+    <td>any</td>
+    <td>string</td>
+    <td>Al escriure any, mostrarà directament el nom de tots els barris</td>
+  </tr>
 </table>
