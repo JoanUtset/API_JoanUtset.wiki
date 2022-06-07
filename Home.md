@@ -7,7 +7,7 @@
 
 <table>
   <tr>
-    <th style="background-color: lightcyan;">REQUEST</td>
+    <th>REQUEST</td>
   </tr>
   <tr>
     <td>GET api/barris</td>
