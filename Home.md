@@ -106,5 +106,24 @@
     <td>string</td>
     <td>nom districte seleccionat</td>
   </tr>
-
+  <tr>
+    <td>lloguer_mitja</td>
+    <td>string</td>
+    <td>lloguer mitjà mensual</td>
+  </tr>
+  <tr>
+    <td>preu</td>
+    <td>integer</td>
+    <td>preu lloguer mitjà barri</td>
+  </tr>
+  <tr>
+    <td>created_at </td>
+    <td>date</td>
+    <td>data creació registre</td>
+  </tr>
+  <tr>
+    <td>updated_at </td>
+    <td>date</td>
+    <td>data ultima actualització registre</td>
+  </tr>
 </table>
