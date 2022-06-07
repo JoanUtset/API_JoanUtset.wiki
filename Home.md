@@ -7,7 +7,16 @@
 
 <table>
   <tr>
-    <th colspan="3">Request</th>
+    <td>REQUEST</td>
+  </tr>
+  <tr>
+    <td>GET api/barris</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan="3">RESPONSE: JSON</th>
   </tr>
   <tr>
     <th colspan="3">GET api/barris</th>
@@ -18,8 +27,8 @@
     <td>Description</td>
   </tr>
   <tr>
-    <td>any</td>
+    <td>barris</td>
     <td>string</td>
-    <td>Al escriure any, mostrarà directament el nom de tots els barris</td>
+    <td>Al escriure barris, mostrarà el nom de tots els barris</td>
   </tr>
 </table>
