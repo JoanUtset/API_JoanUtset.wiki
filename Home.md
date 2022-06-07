@@ -7,17 +7,14 @@
 
 <table>
   <tr>
-    <td>One</td>
-    <td>Two</td>
+    <th colspan="3">Request</th>
   </tr>
   <tr>
-    <td colspan="2">Three</td>
+    <th colspan="3">GET api/barris</th>
+  </tr>
+  <tr>
+    <td>Param</td>
+    <td>Values</td>
+    <td>Description</td>
   </tr>
 </table>
-
-|                    Request                    |
-|                 GET api/barris                |
-|     Param     |     Values    | Description   |
-| ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Second Header |
-| Content Cell  | Content Cell  | Second Header |
